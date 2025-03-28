@@ -8,6 +8,9 @@
 ![befc74fcb36d2309976b05476aeb839d](https://github.com/user-attachments/assets/aa6537ae-bb13-47f3-8175-d72b561872ef)
 
 
+<img width="692" alt="image" src="https://github.com/user-attachments/assets/c66d3d73-5566-49d3-ba87-cd113902858c" />
+
+
 
 ![](https://github.com/scateu/tsv_edl.vim/blob/main/screenshots/fcpx.jpg)
 
