@@ -7,7 +7,7 @@
 
 ![befc74fcb36d2309976b05476aeb839d](https://github.com/user-attachments/assets/aa6537ae-bb13-47f3-8175-d72b561872ef)
 
-![90831fb3159a8f1f2e1b0aa3284e0cce](https://github.com/user-attachments/assets/08195130-f3f8-449e-9001-d8c9d427d10a)
+
 
 ![](https://github.com/scateu/tsv_edl.vim/blob/main/screenshots/fcpx.jpg)
 
